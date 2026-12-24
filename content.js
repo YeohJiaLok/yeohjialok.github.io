@@ -76,7 +76,7 @@ window.RESUME = {
     { name: "PCET: Certified Entry-Level Tester with Python", issuer: "OpenEDG", note: "PCET-30-01", art: "test", link: "" },
     { name: "WDE: Certified Entry-Level Web Developer", issuer: "OpenEDG", note: "WDE-40-01", art: "web", link: "" },
     { name: "JSE: Certified Entry-Level JavaScript Programmer", issuer: "OpenEDG", note: "JSE-40-01", art: "script", link: "" },
-    { name: "CCNA: Enterprise Networking, Security, and Automation", issuer: "Cisco", note: "", art: "network", link: "" }
+    { name: "CCNA: Enterprise Networking, Security, and Automation", issuer: "Cisco", note: "Networking Academy course", art: "network", link: "" }
   ],
 
   education: [
